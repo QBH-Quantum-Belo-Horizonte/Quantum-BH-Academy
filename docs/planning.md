@@ -17,9 +17,9 @@
 
 ### Sprint 1 — Estrutura e Containerização
 
-* [ ] Inicializar o projeto utilizando `create-astro` com o template mínimo.
-* [ ] Instalar e configurar o Tailwind CSS nativamente no projeto.
-* [ ] Configurar o arquivo `tsconfig.json` de forma estrita (`strict: true`) para manter a previsibilidade técnica.
+* [X] Inicializar o projeto utilizando `create-astro` com o template mínimo.
+* [X] Instalar e configurar o Tailwind CSS nativamente no projeto.
+* [X] Configurar o arquivo `tsconfig.json` de forma estrita (`strict: true`) para manter a previsibilidade técnica.
 * [ ] Escrever o `Dockerfile` com build multi-stage (Stage 1: Node Builder / Stage 2: Nginx Runner).
 * [ ] Criar e configurar o arquivo `.dockerignore` para otimizar o tamanho do contexto da imagem.
 
